@@ -1,0 +1,68 @@
+name: Atualizar Microdados de Alunos ES (Enade + Enamed)
+
+on:
+  workflow_dispatch:
+    inputs:
+      fontes:
+        description: "IDs separados por vírgula (ex: enade_bacharelado_cst_2025,enade_2023). Vazio = ativas padrão."
+        required: false
+        default: ""
+  schedule:
+    # Roda toda segunda-feira às 09h00 (horário de Brasília)
+    - cron: "0 12 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  coletar_microdados:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependências
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Instalar Chromium do Playwright
+        run: playwright install --with-deps chromium
+
+      - name: Tentar fallback via GitHub Release (se existir)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p entrada
+          gh release download microdados-enade-enamed-es \
+            --pattern "*.zip" \
+            --dir entrada \
+            --clobber || true
+          gh release download microdados-enamed-2026 \
+            --pattern "*.zip" \
+            --dir entrada \
+            --clobber || true
+
+      - name: Executar coletor de microdados (Enade + Enamed - ES)
+        env:
+          PROXY_BR: ${{ secrets.PROXY_BR }}
+          FONTES_ATIVAS: ${{ github.event.inputs.fontes }}
+        run: python coletor_microdados_enade_enamed_es.py
+
+      - name: Publicar microdados do ES
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A dados/microdados/
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: atualizar microdados de alunos ES (Enade e Enamed)"
+            git pull --rebase
+            git push
+          fi
