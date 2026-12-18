@@ -1,3 +1,6 @@
+import gc
+import gzip
+import html
 import json
 import math
 import os
@@ -7,7 +10,9 @@ import tempfile
 import unicodedata
 import zipfile
 from datetime import datetime, timezone
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urljoin, urlparse
 
 import openpyxl
 import pandas as pd
@@ -19,18 +24,77 @@ from playwright.sync_api import sync_playwright
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
-URL_ZIP = "https://download.inep.gov.br/microdados/microdados_enamed_2026.zip"
-PAGINA_REFERER = "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enamed"
-ARQUIVO_FALLBACK_LOCAL = Path("entrada/microdados_enamed_2026.zip")
-EXAME_NOME = "ENAMED"
-ANO_EXAME = "2026"
+FONTES_MICRODADOS = [
+    {
+        "id": "enamed_2026",
+        "exame": "ENAMED",
+        "recorte": "medicina",
+        "ano": "2026",
+        "url_direta": "https://download.inep.gov.br/microdados/microdados_enamed_2026.zip",
+        "pagina_oficial": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enamed",
+        "palavras_incluir": ["enamed"],
+        "palavras_excluir": [],
+        "patterns_local": ["microdados_enamed_2026.zip", "*enamed*2026*.zip"],
+        "ativa_por_padrao": True,
+    },
+    {
+        "id": "enamed_2025",
+        "exame": "ENAMED",
+        "recorte": "medicina",
+        "ano": "2025",
+        "url_direta": "https://download.inep.gov.br/microdados/microdados_enamed_2025.zip",
+        "pagina_oficial": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enamed",
+        "palavras_incluir": ["enamed"],
+        "palavras_excluir": [],
+        "patterns_local": ["microdados_enamed_2025.zip", "*enamed*2025*.zip"],
+        "ativa_por_padrao": True,
+    },
+    {
+        "id": "enade_bacharelado_cst_2025",
+        "exame": "ENADE",
+        "recorte": "bacharelado_cst",
+        "ano": "2025",
+        "url_direta": None,
+        "pagina_oficial": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enade",
+        "palavras_incluir": ["bacharel", "cst", "enade"],
+        "palavras_excluir": ["licenciat", "enamed"],
+        "patterns_local": ["*enade*bacharel*2025*.zip", "*enade*2025*.zip"],
+        "ativa_por_padrao": True,
+    },
+    {
+        "id": "enade_licenciaturas_2025",
+        "exame": "ENADE",
+        "recorte": "licenciaturas",
+        "ano": "2025",
+        "url_direta": None,
+        "pagina_oficial": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enade-das-licenciaturas",
+        "palavras_incluir": ["licenciat", "enade"],
+        "palavras_excluir": ["bacharel", "enamed"],
+        "patterns_local": ["*enade*licenciat*2025*.zip", "*licenciat*2025*.zip"],
+        "ativa_por_padrao": True,
+    },
+    {
+        "id": "enade_2023",
+        "exame": "ENADE",
+        "recorte": "geral",
+        "ano": "2023",
+        "url_direta": "https://download.inep.gov.br/microdados/microdados_enade_2023.zip",
+        "pagina_oficial": "https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/enade",
+        "palavras_incluir": ["enade"],
+        "palavras_excluir": ["licenciat", "enamed"],
+        "patterns_local": ["microdados_enade_2023.zip", "*enade*2023*.zip"],
+        "ativa_por_padrao": False,
+    },
+]
 
-PASTA_SAIDA = Path("dados")
-ARQUIVO_CONSOLIDADO = PASTA_SAIDA / "enamed_2026_es_consolidado.json"
-ARQUIVO_ERRO = PASTA_SAIDA / "ultimo_erro_es.json"
+PASTA_ENTRADA = Path("entrada")
+PASTA_SAIDA = Path("dados/microdados")
+ARQUIVO_INDICE = PASTA_SAIDA / "indice_microdados_es.json"
+
+TAMANHO_BLOCO_CSV = 100_000
 LIMITE_COMPACTACAO_BYTES = 45 * 1024 * 1024  # 45 MiB
+LIMITE_GZIP_BYTES = 95 * 1024 * 1024         # 95 MiB (folga para o limite de 100 MiB do GitHub)
 
-# Ordem fixa de prioridade: prefere UF do curso/IES antes de UF da prova
 COLS_UF_PRIORIDADE = [
     "SG_UF_CURSO",
     "CO_UF_CURSO",
@@ -86,6 +150,15 @@ def normalizar_codigo(valor) -> str:
     return s
 
 
+def normalizar_serie_codigo(serie: pd.Series) -> pd.Series:
+    return (
+        serie.fillna("")
+        .astype(str)
+        .str.strip()
+        .str.replace(r"\.0+$", "", regex=True)
+    )
+
+
 def validar_zip(caminho: Path) -> bool:
     if not caminho.exists() or caminho.stat().st_size < 100:
         return False
@@ -103,113 +176,19 @@ def limpar_arquivo(caminho: Path):
         caminho.unlink(missing_ok=True)
 
 
+def encontrar_zip_local(patterns: list[str]) -> Path | None:
+    if not PASTA_ENTRADA.exists():
+        return None
+    for pat in patterns:
+        for candidato in sorted(PASTA_ENTRADA.glob(pat)):
+            if validar_zip(candidato):
+                return candidato
+    return None
+
+
 # ============================================================
-# Download em cascata anti-bloqueio
+# Proxies brasileiros e busca de HTML em cascata
 # ============================================================
-
-def tentar_local(destino: Path):
-    if not ARQUIVO_FALLBACK_LOCAL.exists():
-        raise FileNotFoundError(f"Arquivo não encontrado em {ARQUIVO_FALLBACK_LOCAL}")
-    if not validar_zip(ARQUIVO_FALLBACK_LOCAL):
-        raise ValueError("Arquivo local existe, mas não é um ZIP válido.")
-    destino.write_bytes(ARQUIVO_FALLBACK_LOCAL.read_bytes())
-
-
-def tentar_curl_cffi(url: str, destino: Path, proxy: str | None = None):
-    headers = {
-        "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
-        "Referer": PAGINA_REFERER,
-        "Accept": "application/zip,application/octet-stream,*/*;q=0.8",
-    }
-    proxies = {"http": proxy, "https": proxy} if proxy else None
-    with cffi_requests.Session(impersonate="chrome", verify=False) as s:
-        with s.stream("GET", url, headers=headers, proxies=proxies, timeout=180) as r:
-            if r.status_code != 200:
-                raise RuntimeError(f"HTTP {r.status_code}")
-            with open(destino, "wb") as f:
-                for chunk in r.iter_content():
-                    if chunk:
-                        f.write(chunk)
-
-    if not validar_zip(destino):
-        limpar_arquivo(destino)
-        raise RuntimeError("Resposta não é um ZIP válido (possível bloqueio HTML).")
-
-
-def tentar_curl_cli(url: str, destino: Path, proxy: str | None = None, max_time: int = 240):
-    cmd = [
-        "curl",
-        "-L",
-        "-k",
-        "-f",
-        "--http1.1",
-        "--connect-timeout", "12",
-        "--max-time", str(max_time),
-        "--retry", "2" if proxy else "4",
-        "--retry-delay", "4",
-        "--retry-all-errors",
-        "-A", USER_AGENT_BR,
-        "-H", "Accept-Language: pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
-        "-H", f"Referer: {PAGINA_REFERER}",
-        "-o", str(destino),
-    ]
-    if proxy:
-        cmd.extend(["-x", proxy])
-    cmd.append(url)
-
-    res = subprocess.run(cmd, capture_output=True, text=True)
-    if res.returncode != 0:
-        limpar_arquivo(destino)
-        erro = (res.stderr or res.stdout).strip()[:300]
-        raise RuntimeError(f"curl código {res.returncode}: {erro}")
-
-    if not validar_zip(destino):
-        limpar_arquivo(destino)
-        raise RuntimeError("Arquivo baixado não passou na validação de assinatura ZIP.")
-
-
-def tentar_playwright(url: str, destino: Path, proxy: str | None = None):
-    proxy_cfg = {"server": proxy} if proxy else None
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True, proxy=proxy_cfg)
-        try:
-            context = browser.new_context(
-                user_agent=USER_AGENT_BR,
-                locale="pt-BR",
-                timezone_id="America/Sao_Paulo",
-                accept_downloads=True,
-                ignore_https_errors=True,
-                extra_http_headers={
-                    "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
-                },
-            )
-            page = context.new_page()
-
-            try:
-                page.goto(PAGINA_REFERER, wait_until="domcontentloaded", timeout=45000)
-                page.wait_for_timeout(1500)
-            except Exception as exc:
-                print(f"[AVISO] Página de referer não abriu totalmente: {exc}")
-
-            with page.expect_download(timeout=240000) as dl_info:
-                try:
-                    page.goto(url, wait_until="commit", timeout=60000)
-                except Exception as exc:
-                    if "Download is starting" not in str(exc):
-                        raise
-
-            download = dl_info.value
-            falha = download.failure()
-            if falha:
-                raise RuntimeError(f"Falha no download do Chromium: {falha}")
-            download.save_as(str(destino))
-        finally:
-            browser.close()
-
-    if not validar_zip(destino):
-        limpar_arquivo(destino)
-        raise RuntimeError("Download via Playwright não é um ZIP válido.")
-
 
 def buscar_proxies_br(limite: int = 20) -> list[str]:
     candidatos: list[str] = []
@@ -253,51 +232,353 @@ def buscar_proxies_br(limite: int = 20) -> list[str]:
     return list(dict.fromkeys(candidatos))[:limite]
 
 
-def baixar_em_cascata(url: str, destino: Path) -> tuple[str, list[dict]]:
-    historico: list[dict] = []
+def obter_proxies_sob_demanda(cache: dict) -> list[str]:
+    if not cache["buscado"]:
+        cache["lista"] = buscar_proxies_br(limite=20)
+        cache["buscado"] = True
+        print(f"[PROXIES BR] {len(cache['lista'])} candidato(s) encontrado(s).")
+    return cache["lista"]
 
-    estrategias_diretas = [
-        ("local_ou_release", lambda: tentar_local(destino)),
-        ("curl_cffi_chrome", lambda: tentar_curl_cffi(url, destino)),
-        ("curl_http11_ptbr", lambda: tentar_curl_cli(url, destino)),
-        ("playwright_ptbr", lambda: tentar_playwright(url, destino)),
-    ]
 
-    for nome, fn in estrategias_diretas:
-        print(f"[TENTATIVA] {nome}...")
-        try:
-            fn()
-            historico.append({"estrategia": nome, "status": "ok"})
-            return nome, historico
-        except Exception as exc:
-            print(f"[FALHOU] {nome}: {exc}")
-            historico.append({"estrategia": nome, "status": "erro", "detalhe": str(exc)[:300]})
+def baixar_html_em_cascata(url: str, cache_proxies: dict) -> str:
+    headers = {
+        "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    }
 
-    proxies = buscar_proxies_br(limite=20)
-    print(f"[PROXIES BR] {len(proxies)} candidato(s) encontrado(s).")
-    for idx, proxy in enumerate(proxies, start=1):
-        mascara = proxy.split("@")[-1]
-        nome = f"proxy_br_{idx} ({mascara})"
-        print(f"[TENTATIVA] {nome}...")
-        try:
-            tentar_curl_cffi(url, destino, proxy=proxy)
-            historico.append({"estrategia": nome, "status": "ok"})
-            return nome, historico
-        except Exception as exc_cffi:
+    def via_cffi(proxy: str | None = None) -> str:
+        proxies = {"http": proxy, "https": proxy} if proxy else None
+        with cffi_requests.Session(impersonate="chrome", verify=False) as s:
+            r = s.get(url, headers=headers, proxies=proxies, timeout=45)
+            if r.status_code != 200 or "<a" not in r.text.lower():
+                raise RuntimeError(f"HTTP {r.status_code} ou HTML inválido")
+            return r.text
+
+    def via_curl(proxy: str | None = None) -> str:
+        cmd = [
+            "curl", "-L", "-k", "-f", "--http1.1",
+            "--connect-timeout", "12", "--max-time", "45",
+            "--retry", "2", "--retry-delay", "3",
+            "-A", USER_AGENT_BR,
+            "-H", "Accept-Language: pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+        ]
+        if proxy:
+            cmd.extend(["-x", proxy])
+        cmd.append(url)
+        res = subprocess.run(cmd, capture_output=True, text=True)
+        if res.returncode != 0 or "<a" not in res.stdout.lower():
+            raise RuntimeError(f"curl código {res.returncode}")
+        return res.stdout
+
+    def via_playwright() -> str:
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
             try:
-                tentar_curl_cli(url, destino, proxy=proxy, max_time=90)
-                historico.append({"estrategia": nome, "status": "ok"})
-                return nome, historico
-            except Exception as exc_curl:
-                detalhe = f"cffi: {exc_cffi} | curl: {exc_curl}"[:300]
-                print(f"[FALHOU] {nome}: {detalhe}")
-                historico.append({"estrategia": nome, "status": "erro", "detalhe": detalhe})
+                context = browser.new_context(
+                    user_agent=USER_AGENT_BR,
+                    locale="pt-BR",
+                    timezone_id="America/Sao_Paulo",
+                    ignore_https_errors=True,
+                )
+                page = context.new_page()
+                page.goto(url, wait_until="domcontentloaded", timeout=45000)
+                page.wait_for_timeout(1500)
+                conteudo = page.content()
+                if "<a" not in conteudo.lower():
+                    raise RuntimeError("HTML vazio via Playwright")
+                return conteudo
+            finally:
+                browser.close()
 
-    raise RuntimeError("Todas as estratégias de download falharam (veja tentativas_download).")
+    for nome, fn in (("cffi", via_cffi), ("curl", via_curl), ("playwright", via_playwright)):
+        try:
+            return fn()
+        except Exception as exc:
+            print(f"[AVISO] Leitura HTML via {nome} falhou para {url}: {exc}")
+
+    for proxy in obter_proxies_sob_demanda(cache_proxies):
+        try:
+            return via_cffi(proxy=proxy)
+        except Exception:
+            try:
+                return via_curl(proxy=proxy)
+            except Exception:
+                continue
+
+    raise RuntimeError(f"Não foi possível acessar a página oficial {url}")
+
+
+class ExtratorLinksZip(HTMLParser):
+    """Extrai links .zip mantendo o ano da seção/título imediatamente anterior."""
+
+    def __init__(self, base_url: str):
+        super().__init__()
+        self.base_url = base_url
+        self.links: list[dict] = []
+        self._em_link = False
+        self._href_atual = ""
+        self._texto_link: list[str] = []
+        self._em_bloco_ano = False
+        self._texto_bloco: list[str] = []
+        self._ano_secao = ""
+
+    def handle_starttag(self, tag: str, attrs):
+        tag_l = tag.lower()
+        attrs_dict = dict(attrs)
+        if tag_l == "a" and attrs_dict.get("href"):
+            self._em_link = True
+            self._href_atual = html.unescape(attrs_dict["href"]).strip()
+            self._texto_link = []
+        elif tag_l in ("h1", "h2", "h3", "h4", "h5", "h6", "strong", "b", "p", "summary"):
+            self._em_bloco_ano = True
+            self._texto_bloco = []
+
+    def handle_data(self, data: str):
+        if self._em_link:
+            self._texto_link.append(data)
+        if self._em_bloco_ano:
+            self._texto_bloco.append(data)
+
+    def handle_endtag(self, tag: str):
+        tag_l = tag.lower()
+        if tag_l == "a" and self._em_link:
+            url_abs = urljoin(self.base_url, self._href_atual)
+            caminho_url = urlparse(url_abs).path.lower()
+            texto = re.sub(r"\s+", " ", "".join(self._texto_link)).strip()
+            if caminho_url.endswith(".zip"):
+                self.links.append({
+                    "url": url_abs,
+                    "texto": texto,
+                    "ano_secao": self._ano_secao,
+                })
+            self._em_link = False
+            self._href_atual = ""
+            self._texto_link = []
+        elif tag_l in ("h1", "h2", "h3", "h4", "h5", "h6", "strong", "b", "p", "summary") and self._em_bloco_ano:
+            bloco = re.sub(r"\s+", " ", "".join(self._texto_bloco)).strip()
+            m_ano = re.fullmatch(r"(20\d{2})\.?", bloco)
+            if m_ano:
+                self._ano_secao = m_ano.group(1)
+            self._em_bloco_ano = False
+            self._texto_bloco = []
+
+
+def descobrir_url_zip(fonte: dict, cache_proxies: dict) -> str:
+    pagina = fonte["pagina_oficial"]
+    ano = str(fonte["ano"])
+    incluir = [normalizar_texto(p) for p in fonte.get("palavras_incluir", [])]
+    excluir = [normalizar_texto(p) for p in fonte.get("palavras_excluir", [])]
+
+    print(f"[{fonte['id']}] Buscando link .zip em {pagina}...")
+    html_txt = baixar_html_em_cascata(pagina, cache_proxies)
+
+    parser = ExtratorLinksZip(pagina)
+    parser.feed(html_txt)
+
+    candidatos = []
+    for item in parser.links:
+        url_l = item["url"].lower()
+        texto_norm = normalizar_texto(item["texto"])
+        combinado = f"{texto_norm} {url_l}"
+
+        if ano not in combinado and item["ano_secao"] != ano:
+            continue
+        if any(exc in combinado for exc in excluir):
+            continue
+
+        score = 0
+        if "download.inep.gov.br" in url_l:
+            score += 10
+        if ano in url_l:
+            score += 5
+        if ano in texto_norm:
+            score += 4
+        if item["ano_secao"] == ano:
+            score += 3
+        score += sum(3 for inc in incluir if inc in combinado)
+        if "microdados" in combinado:
+            score += 2
+
+        candidatos.append((score, item))
+
+    if not candidatos:
+        amostra = [x["url"] for x in parser.links[:10]]
+        raise RuntimeError(
+            f"Nenhum link .zip compatível encontrado para {fonte['id']} em {pagina}. "
+            f"Links .zip vistos: {amostra}"
+        )
+
+    candidatos.sort(key=lambda x: x[0], reverse=True)
+    escolhido = candidatos[0][1]["url"]
+    print(f"[{fonte['id']}] Link encontrado: {escolhido}")
+    return escolhido
 
 
 # ============================================================
-# Descoberta e leitura do dicionário de dados
+# Download de ZIP em cascata anti-bloqueio
+# ============================================================
+
+def tentar_curl_cffi_zip(url: str, referer: str, destino: Path, proxy: str | None = None):
+    headers = {
+        "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+        "Referer": referer,
+        "Accept": "application/zip,application/octet-stream,*/*;q=0.8",
+    }
+    proxies = {"http": proxy, "https": proxy} if proxy else None
+    with cffi_requests.Session(impersonate="chrome", verify=False) as s:
+        with s.stream("GET", url, headers=headers, proxies=proxies, timeout=240) as r:
+            if r.status_code != 200:
+                raise RuntimeError(f"HTTP {r.status_code}")
+            with open(destino, "wb") as f:
+                for chunk in r.iter_content():
+                    if chunk:
+                        f.write(chunk)
+
+    if not validar_zip(destino):
+        limpar_arquivo(destino)
+        raise RuntimeError("Resposta não é um ZIP válido.")
+
+
+def tentar_curl_cli_zip(url: str, referer: str, destino: Path, proxy: str | None = None, max_time: int = 300):
+    cmd = [
+        "curl", "-L", "-k", "-f", "--http1.1",
+        "--connect-timeout", "15",
+        "--max-time", str(max_time),
+        "--retry", "2" if proxy else "4",
+        "--retry-delay", "5",
+        "--retry-all-errors",
+        "-A", USER_AGENT_BR,
+        "-H", "Accept-Language: pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+        "-H", f"Referer: {referer}",
+        "-o", str(destino),
+    ]
+    if proxy:
+        cmd.extend(["-x", proxy])
+    cmd.append(url)
+
+    res = subprocess.run(cmd, capture_output=True, text=True)
+    if res.returncode != 0:
+        limpar_arquivo(destino)
+        erro = (res.stderr or res.stdout).strip()[:300]
+        raise RuntimeError(f"curl código {res.returncode}: {erro}")
+
+    if not validar_zip(destino):
+        limpar_arquivo(destino)
+        raise RuntimeError("Arquivo baixado não passou na validação ZIP.")
+
+
+def tentar_playwright_zip(url: str, referer: str, destino: Path):
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        try:
+            context = browser.new_context(
+                user_agent=USER_AGENT_BR,
+                locale="pt-BR",
+                timezone_id="America/Sao_Paulo",
+                accept_downloads=True,
+                ignore_https_errors=True,
+                extra_http_headers={
+                    "Accept-Language": "pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7",
+                },
+            )
+            page = context.new_page()
+
+            try:
+                page.goto(referer, wait_until="domcontentloaded", timeout=45000)
+                page.wait_for_timeout(1500)
+            except Exception as exc:
+                print(f"[AVISO] Referer não carregou totalmente: {exc}")
+
+            with page.expect_download(timeout=300000) as dl_info:
+                try:
+                    page.goto(url, wait_until="commit", timeout=60000)
+                except Exception as exc:
+                    if "Download is starting" not in str(exc):
+                        raise
+
+            download = dl_info.value
+            falha = download.failure()
+            if falha:
+                raise RuntimeError(f"Falha no download do Chromium: {falha}")
+            download.save_as(str(destino))
+        finally:
+            browser.close()
+
+    if not validar_zip(destino):
+        limpar_arquivo(destino)
+        raise RuntimeError("Download via Playwright não é um ZIP válido.")
+
+
+def baixar_zip_fonte(fonte: dict, destino: Path, cache_proxies: dict) -> tuple[str | None, str, list[dict]]:
+    historico: list[dict] = []
+    referer = fonte["pagina_oficial"]
+
+    # 1. Fallback local (arquivo baixado da GitHub Release)
+    local = encontrar_zip_local(fonte["patterns_local"])
+    if local:
+        print(f"[{fonte['id']}] Usando arquivo local: {local.name}")
+        destino.write_bytes(local.read_bytes())
+        historico.append({"estrategia": f"local_ou_release ({local.name})", "status": "ok"})
+        return fonte.get("url_direta"), f"local_ou_release ({local.name})", historico
+
+    # 2. Define URL (direta se houver, senão autodescoberta na página oficial)
+    urls_para_tentar: list[str] = []
+    if fonte.get("url_direta"):
+        urls_para_tentar.append(fonte["url_direta"])
+    else:
+        url_desc = descobrir_url_zip(fonte, cache_proxies)
+        urls_para_tentar.append(url_desc)
+
+    for tentativa_url_idx in range(2):
+        url_atual = urls_para_tentar[tentativa_url_idx]
+        estrategias = [
+            ("curl_cffi_chrome", lambda u=url_atual: tentar_curl_cffi_zip(u, referer, destino)),
+            ("curl_http11_ptbr", lambda u=url_atual: tentar_curl_cli_zip(u, referer, destino)),
+            ("playwright_ptbr", lambda u=url_atual: tentar_playwright_zip(u, referer, destino)),
+        ]
+        for nome, fn in estrategias:
+            print(f"[{fonte['id']}] Tentativa {nome} -> {url_atual}")
+            try:
+                fn()
+                historico.append({"estrategia": nome, "url": url_atual, "status": "ok"})
+                return url_atual, nome, historico
+            except Exception as exc:
+                print(f"[{fonte['id']}] Falhou {nome}: {exc}")
+                historico.append({"estrategia": nome, "url": url_atual, "status": "erro", "detalhe": str(exc)[:250]})
+
+        # Proxies brasileiros
+        for idx, proxy in enumerate(obter_proxies_sob_demanda(cache_proxies), start=1):
+            mascara = proxy.split("@")[-1]
+            nome = f"proxy_br_{idx} ({mascara})"
+            try:
+                tentar_curl_cffi_zip(url_atual, referer, destino, proxy=proxy)
+                historico.append({"estrategia": nome, "url": url_atual, "status": "ok"})
+                return url_atual, nome, historico
+            except Exception as exc_cffi:
+                try:
+                    tentar_curl_cli_zip(url_atual, referer, destino, proxy=proxy, max_time=120)
+                    historico.append({"estrategia": nome, "url": url_atual, "status": "ok"})
+                    return url_atual, nome, historico
+                except Exception as exc_curl:
+                    detalhe = f"cffi: {exc_cffi} | curl: {exc_curl}"[:250]
+                    historico.append({"estrategia": nome, "url": url_atual, "status": "erro", "detalhe": detalhe})
+
+        # Se havia URL direta e ela falhou, tenta autodescoberta na página oficial como segunda chance
+        if tentativa_url_idx == 0 and fonte.get("url_direta"):
+            try:
+                nova_url = descobrir_url_zip(fonte, cache_proxies)
+                if nova_url not in urls_para_tentar:
+                    urls_para_tentar.append(nova_url)
+                    continue
+            except Exception as exc:
+                historico.append({"estrategia": "autodescoberta_fallback", "status": "erro", "detalhe": str(exc)[:250]})
+        break
+
+    raise RuntimeError("Todas as estratégias de download falharam.")
+
+
+# ============================================================
+# Extração de arquivos e dicionário de dados
 # ============================================================
 
 def extrair_arquivos_pacote(zip_local: Path, pasta_destino: Path) -> tuple[list[Path], list[Path]]:
@@ -309,7 +590,7 @@ def extrair_arquivos_pacote(zip_local: Path, pasta_destino: Path) -> tuple[list[
 
     pastas_nao_dados = {
         "dicionario", "dicionarios", "documentacao", "inputs",
-        "provas", "gabaritos", "questionarios", "notas tecnicas",
+        "provas", "gabaritos", "questionarios", "notas tecnicas", "leia-me",
     }
     termos_nao_dados = (
         "dicion", "layout", "leia-me", "leia_me", "readme",
@@ -326,14 +607,12 @@ def extrair_arquivos_pacote(zip_local: Path, pasta_destino: Path) -> tuple[list[
         stem_norm = normalizar_texto(p.stem)
         partes_norm = {normalizar_texto(part) for part in p.parts[:-1]}
 
-        # Candidato a dicionário de dados
         if ext in prioridade_ext and (
             any(t in stem_norm for t in termos_dicionario)
             or any("dicion" in part for part in partes_norm)
         ):
             arquivos_dicionario.append(p)
 
-        # Candidato a arquivo de microdados
         if ext in (".csv", ".txt"):
             if partes_norm & pastas_nao_dados:
                 continue
@@ -361,8 +640,7 @@ def extrair_pares_texto(texto: str, var_atual: str) -> dict[str, str]:
         linha = linha.strip()
         if not linha:
             continue
-        partes = PADRAO_SPLIT_PONTO_VIRGULA.split(linha)
-        linhas_brutas.extend(p.strip() for p in partes if p.strip())
+        linhas_brutas.extend(p.strip() for p in PADRAO_SPLIT_PONTO_VIRGULA.split(linha) if p.strip())
 
     for linha in linhas_brutas:
         match = PADRAO_PAR.match(linha)
@@ -404,13 +682,9 @@ def detectar_cabecalho_dicionario(linhas: list[list[str]]) -> tuple[int, dict] |
             if col_cat_desc is None and any(
                 k in val
                 for k in (
-                    "descricao da categoria",
-                    "descricao das categorias",
-                    "descricao do codigo",
-                    "descricao valor",
-                    "rotulo da categoria",
-                    "legenda da categoria",
-                    "significado",
+                    "descricao da categoria", "descricao das categorias",
+                    "descricao do codigo", "descricao valor",
+                    "rotulo da categoria", "legenda da categoria", "significado",
                 )
             ):
                 col_cat_desc = idx
@@ -438,7 +712,6 @@ def detectar_cabecalho_dicionario(linhas: list[list[str]]) -> tuple[int, dict] |
         if col_cat_desc is not None and col_cat_list:
             col_cat_cod = col_cat_list[0]
         elif len(col_cat_list) >= 2:
-            # Cobre cabeçalho "CATEGORIAS" mesclado em duas colunas no Excel
             col_cat_cod = col_cat_list[0]
             col_cat_desc = col_cat_list[1]
         elif len(col_cat_list) == 1:
@@ -454,7 +727,6 @@ def detectar_cabecalho_dicionario(linhas: list[list[str]]) -> tuple[int, dict] |
             "col_cat_desc": col_cat_desc,
             "col_cat_unica": col_cat_unica,
         }
-
     return None
 
 
@@ -464,12 +736,6 @@ def extrair_dicionario_de_linhas(linhas: list[list[str]], dicionario: dict[str, 
         return
 
     idx_header, cols = cabecalho
-    col_nome = cols["col_nome"]
-    col_desc = cols["col_desc"]
-    col_cat_cod = cols["col_cat_cod"]
-    col_cat_desc = cols["col_cat_desc"]
-    col_cat_unica = cols["col_cat_unica"]
-
     var_atual: str | None = None
 
     def get_cel(row: list[str], idx: int | None) -> str:
@@ -481,10 +747,9 @@ def extrair_dicionario_de_linhas(linhas: list[list[str]], dicionario: dict[str, 
         if not any(c.strip() for c in row if c):
             continue
 
-        cel_nome = get_cel(row, col_nome)
+        cel_nome = get_cel(row, cols["col_nome"])
         cel_nome_norm = normalizar_texto(cel_nome)
 
-        # Ignora cabeçalhos repetidos no meio da planilha/PDF
         if cel_nome_norm in {"nome", "variavel", "nome da variavel", "nome variavel", "campo"}:
             var_atual = None
             continue
@@ -493,26 +758,23 @@ def extrair_dicionario_de_linhas(linhas: list[list[str]], dicionario: dict[str, 
             var_atual = cel_nome.upper()
             dicionario.setdefault(var_atual, {"descricao": "", "valores": {}})
         elif cel_nome and not PADRAO_VARIAVEL.fullmatch(cel_nome):
-            # Linha de título de seção
-            if not any(get_cel(row, c) for c in (col_cat_cod, col_cat_desc, col_cat_unica)):
+            if not any(get_cel(row, c) for c in (cols["col_cat_cod"], cols["col_cat_desc"], cols["col_cat_unica"])):
                 var_atual = None
             continue
 
         if not var_atual:
             continue
 
-        cel_desc = get_cel(row, col_desc)
+        cel_desc = get_cel(row, cols["col_desc"])
         if cel_desc and not dicionario[var_atual]["descricao"]:
             dicionario[var_atual]["descricao"] = re.sub(r"\s+", " ", cel_desc).strip()
 
-        txt_cod = get_cel(row, col_cat_cod)
-        txt_cat_desc = get_cel(row, col_cat_desc)
-        txt_unica = get_cel(row, col_cat_unica)
+        txt_cod = get_cel(row, cols["col_cat_cod"])
+        txt_cat_desc = get_cel(row, cols["col_cat_desc"])
+        txt_unica = get_cel(row, cols["col_cat_unica"])
 
         if (
-            txt_cod
-            and txt_cat_desc
-            and txt_cod != txt_cat_desc
+            txt_cod and txt_cat_desc and txt_cod != txt_cat_desc
             and PADRAO_CODIGO_CURTO.fullmatch(txt_cod)
             and txt_cod.lower() not in STOPWORDS_COD
         ):
@@ -527,7 +789,6 @@ def extrair_dicionario_de_linhas(linhas: list[list[str]], dicionario: dict[str, 
 
 
 def ler_linhas_xlsx(caminho: Path) -> list[tuple[str, list[list[str]]]]:
-    # read_only=False é obrigatório para popular ws.merged_cells.ranges
     wb = openpyxl.load_workbook(caminho, data_only=True)
     abas = []
     try:
@@ -566,7 +827,7 @@ def ler_linhas_ods(caminho: Path) -> list[tuple[str, list[list[str]]]]:
 
 def ler_linhas_texto_tabular(caminho: Path) -> list[tuple[str, list[list[str]]]]:
     for enc in ("utf-8-sig", "latin-1", "utf-8"):
-        for sep in (";", ",", "\t"):
+        for sep in (";", "|", ",", "\t"):
             try:
                 df = pd.read_csv(caminho, sep=sep, encoding=enc, header=None, dtype=str, on_bad_lines="skip")
                 if df.shape[1] >= 2:
@@ -599,11 +860,9 @@ def carregar_dicionario(arquivos_dicionario: list[Path]) -> tuple[dict[str, dict
 
     for arq in arquivos_dicionario:
         ext = arq.suffix.lower()
-        # Evita ler PDF se já extraiu categorias de planilha estruturada
         if ext == ".pdf" and info["total_variaveis_com_categorias"] > 0:
             continue
 
-        print(f"[DICIONÁRIO] Lendo {arq.name}...")
         try:
             if ext in (".xlsx", ".xlsm"):
                 abas = ler_linhas_xlsx(arq)
@@ -620,19 +879,14 @@ def carregar_dicionario(arquivos_dicionario: list[Path]) -> tuple[dict[str, dict
             continue
 
         antes = len(dicionario)
-        for nome_aba, linhas in abas:
+        for _, linhas in abas:
             extrair_dicionario_de_linhas(linhas, dicionario)
-
         if len(dicionario) > antes:
             info["arquivos_lidos"].append(arq.name)
 
         info["total_variaveis_mapeadas"] = len(dicionario)
         info["total_variaveis_com_categorias"] = sum(1 for v in dicionario.values() if v["valores"])
 
-    print(
-        f"[DICIONÁRIO] {info['total_variaveis_mapeadas']} variáveis "
-        f"({info['total_variaveis_com_categorias']} com categorias)."
-    )
     return dicionario, info
 
 
@@ -672,11 +926,10 @@ def aplicar_dicionario(
         serie = df_es[col]
         partes_colunas.append(serie)
 
-        if col in ("EXAME", "ANO_EXAME"):
+        if col in ("EXAME", "RECORTE", "ANO_EXAME"):
             continue
 
-        chave = col.strip().upper()
-        meta = dicionario.get(chave)
+        meta = dicionario.get(col.strip().upper())
         if not meta:
             continue
 
@@ -702,158 +955,235 @@ def aplicar_dicionario(
 
 
 # ============================================================
-# Leitura e filtragem das tabelas de microdados (ES)
+# Leitura em blocos (baixo consumo de RAM) e filtro do ES
 # ============================================================
 
-def ler_tabela_inep(caminho: Path) -> pd.DataFrame:
-    for enc in ("latin-1", "utf-8"):
+def detectar_formato_csv(caminho: Path) -> tuple[str, str]:
+    enc_escolhido = "latin-1"
+    primeira_linha = ""
+    for enc in ("utf-8-sig", "latin-1"):
         try:
-            return pd.read_csv(
-                caminho,
-                sep=";",
-                encoding=enc,
-                dtype=str,
-                low_memory=False,
-                on_bad_lines="skip",
-            )
-        except Exception:
+            with open(caminho, "r", encoding=enc) as f:
+                for linha in f:
+                    if linha.strip():
+                        primeira_linha = linha
+                        break
+            enc_escolhido = enc
+            break
+        except UnicodeDecodeError:
             continue
-    raise RuntimeError(f"Não foi possível ler {caminho.name}")
+
+    contagens = {sep: primeira_linha.count(sep) for sep in (";", "|", "\t", ",")}
+    sep_escolhido = max(contagens, key=contagens.get)
+    if contagens[sep_escolhido] == 0:
+        sep_escolhido = ";"
+    return sep_escolhido, enc_escolhido
 
 
-def encontrar_coluna_prioritaria(df: pd.DataFrame, candidatas: list[str]) -> str | None:
-    mapa = {c.strip().upper(): c for c in df.columns}
+def limpar_nomes_colunas(colunas: list[str]) -> list[str]:
+    return [str(c).replace("\ufeff", "").strip() for c in colunas]
+
+
+def encontrar_coluna_prioritaria(colunas: list[str], candidatas: list[str]) -> str | None:
+    mapa = {c.strip().upper(): c for c in colunas}
     for cand in candidatas:
         if cand in mapa:
             return mapa[cand]
     return None
 
 
-def limpar_saidas_antigas():
-    for padrao in ("*_es_tabular.json", "*_es_tabular.csv"):
-        for antigo in PASTA_SAIDA.glob(padrao):
-            antigo.unlink(missing_ok=True)
-    (PASTA_SAIDA / "catalogo_es.json").unlink(missing_ok=True)
+def salvar_json_com_limite(caminho_json: Path, payload: dict) -> tuple[str, float, bool, bool]:
+    """Salva indentado se leve, compacta se maior que 45 MiB e aplica gzip se >= 95 MiB."""
+    caminho_gz = caminho_json.with_suffix(".json.gz")
+    compactado = False
+    gzipado = False
 
-
-def salvar_consolidado(payload: dict) -> float:
-    with open(ARQUIVO_CONSOLIDADO, "w", encoding="utf-8") as f:
+    with open(caminho_json, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=2, allow_nan=False)
 
-    tamanho = ARQUIVO_CONSOLIDADO.stat().st_size
+    tamanho = caminho_json.stat().st_size
     if tamanho > LIMITE_COMPACTACAO_BYTES:
-        print(
-            f"[AVISO] JSON indentado ficou com {tamanho / (1024 * 1024):.1f} MiB. "
-            "Regravando em formato compacto..."
-        )
-        with open(ARQUIVO_CONSOLIDADO, "w", encoding="utf-8") as f:
+        compactado = True
+        with open(caminho_json, "w", encoding="utf-8") as f:
             json.dump(payload, f, ensure_ascii=False, separators=(",", ":"), allow_nan=False)
-        tamanho = ARQUIVO_CONSOLIDADO.stat().st_size
+        tamanho = caminho_json.stat().st_size
+
+    if tamanho >= LIMITE_GZIP_BYTES:
+        gzipado = True
+        with open(caminho_json, "rb") as src, gzip.open(caminho_gz, "wb", compresslevel=6) as dst:
+            while True:
+                bloco = src.read(1024 * 1024)
+                if not bloco:
+                    break
+                dst.write(bloco)
+        caminho_json.unlink(missing_ok=True)
+        caminho_final = caminho_gz
+        tamanho = caminho_final.stat().st_size
+    else:
+        caminho_gz.unlink(missing_ok=True)
+        caminho_final = caminho_json
 
     tamanho_mib = round(tamanho / (1024 * 1024), 2)
-    print(f"[SAÍDA] {ARQUIVO_CONSOLIDADO} ({tamanho_mib} MiB)")
-    if tamanho_mib >= 95:
-        print("[ALERTA] Arquivo próximo do limite de 100 MiB do GitHub.")
-    return tamanho_mib
+    return caminho_final.name, tamanho_mib, compactado, gzipado
 
 
-def main():
-    PASTA_SAIDA.mkdir(parents=True, exist_ok=True)
+def processar_fonte(fonte: dict, cache_proxies: dict) -> dict:
     agora = datetime.now(timezone.utc).isoformat()
+    destino_json = PASTA_SAIDA / f"{fonte['id']}_es_consolidado.json"
 
-    consolidado = {
-        "uf": "ES",
-        "exame": EXAME_NOME,
-        "ano_exame": ANO_EXAME,
-        "url": URL_ZIP,
+    entrada_indice = {
+        "id": fonte["id"],
+        "exame": fonte["exame"],
+        "recorte": fonte["recorte"],
+        "ano_exame": fonte["ano"],
         "atualizado_em": agora,
         "status": "ok",
-        "aviso_metodologico": (
-            "O Inep ordena arquivos distintos por variáveis diferentes para proteção "
-            "de dados (LGPD). Cada base é mantida separada neste consolidado; não faça "
-            "cruzamento linha a linha entre tabelas diferentes."
-        ),
+        "arquivo_saida": None,
+        "tamanho_mib": 0.0,
+        "compactado": False,
+        "gzipado": False,
+        "url_utilizada": None,
         "estrategia_vencedora": None,
-        "tentativas_download": [],
+        "total_bases_es": 0,
+        "total_arquivos_ignorados": 0,
         "dicionario_info": {},
-        "resumo_tabelas": [],
-        "dicionario": {},
-        "bases": {},
+        "erro": None,
     }
 
     with tempfile.TemporaryDirectory() as tmp:
         tmp_path = Path(tmp)
-        zip_local = tmp_path / "microdados_enamed_2026.zip"
+        zip_local = tmp_path / f"{fonte['id']}.zip"
 
-        try:
-            vencedora, historico = baixar_em_cascata(URL_ZIP, zip_local)
-            consolidado["estrategia_vencedora"] = vencedora
-            consolidado["tentativas_download"] = historico
-        except Exception as exc:
-            erro_payload = {
-                "atualizado_em": agora,
-                "url": URL_ZIP,
-                "status": f"erro_download: {exc}",
-            }
-            with open(ARQUIVO_ERRO, "w", encoding="utf-8") as f:
-                json.dump(erro_payload, f, ensure_ascii=False, indent=2)
-            raise SystemExit(f"[ERRO FATAL] {exc}")
+        url_utilizada, vencedora, historico = baixar_zip_fonte(fonte, zip_local, cache_proxies)
+        entrada_indice["url_utilizada"] = url_utilizada
+        entrada_indice["estrategia_vencedora"] = vencedora
 
         pasta_extraida = tmp_path / "extraido"
         arquivos_dados, arquivos_dicionario = extrair_arquivos_pacote(zip_local, pasta_extraida)
-        dicionario_completo, info_dicionario = carregar_dicionario(arquivos_dicionario)
-        consolidado["dicionario_info"] = info_dicionario
+        zip_local.unlink(missing_ok=True)
 
-        tabelas = []
+        dicionario_completo, info_dicionario = carregar_dicionario(arquivos_dicionario)
+        entrada_indice["dicionario_info"] = info_dicionario
+
+        # 1ª passada (apenas colunas de chave em blocos): coleta CO_CURSO e CO_IES do ES
+        metadados_arquivos = []
         cursos_es: set[str] = set()
         ies_es: set[str] = set()
 
-        # 1ª passada: lê tabelas e coleta chaves do ES a partir da UF do curso/IES
         for arq in arquivos_dados:
             try:
-                df = ler_tabela_inep(arq)
+                sep, enc = detectar_formato_csv(arq)
+                header_df = pd.read_csv(arq, sep=sep, encoding=enc, nrows=0, dtype=str)
+                colunas_orig = list(header_df.columns)
+                colunas_limpas = limpar_nomes_colunas(colunas_orig)
+                mapa_limpo_para_orig = dict(zip(colunas_limpas, colunas_orig))
             except Exception as exc:
-                print(f"[AVISO] Pulando {arq.name}: {exc}")
+                print(f"[{fonte['id']}] [AVISO] Falha no cabeçalho de {arq.name}: {exc}")
                 continue
 
-            col_uf = encontrar_coluna_prioritaria(df, COLS_UF_PRIORIDADE)
-            col_curso = encontrar_coluna_prioritaria(df, ["CO_CURSO"])
-            col_ies = encontrar_coluna_prioritaria(df, ["CO_IES"])
+            col_uf = encontrar_coluna_prioritaria(colunas_limpas, COLS_UF_PRIORIDADE)
+            col_curso = encontrar_coluna_prioritaria(colunas_limpas, ["CO_CURSO"])
+            col_ies = encontrar_coluna_prioritaria(colunas_limpas, ["CO_IES"])
 
-            if col_uf and col_uf.strip().upper() in COLS_UF_PARA_CHAVES:
-                mask_es = df[col_uf].astype(str).str.strip().str.upper().isin(VALORES_ES)
-                df_es_tmp = df[mask_es]
-                if col_curso:
-                    cursos_es.update(df_es_tmp[col_curso].dropna().astype(str).str.strip())
-                if col_ies:
-                    ies_es.update(df_es_tmp[col_ies].dropna().astype(str).str.strip())
+            if col_uf and col_uf.upper() in COLS_UF_PARA_CHAVES:
+                usecols = [mapa_limpo_para_orig[c] for c in (col_uf, col_curso, col_ies) if c]
+                for chunk in pd.read_csv(
+                    arq, sep=sep, encoding=enc, dtype=str,
+                    usecols=usecols, chunksize=TAMANHO_BLOCO_CSV,
+                    low_memory=False, on_bad_lines="skip",
+                ):
+                    chunk.columns = limpar_nomes_colunas(list(chunk.columns))
+                    uf_norm = normalizar_serie_codigo(chunk[col_uf]).str.upper()
+                    chunk_es = chunk[uf_norm.isin(VALORES_ES)]
+                    if col_curso and not chunk_es.empty:
+                        vals = normalizar_serie_codigo(chunk_es[col_curso])
+                        cursos_es.update(v for v in vals if v)
+                    if col_ies and not chunk_es.empty:
+                        vals = normalizar_serie_codigo(chunk_es[col_ies])
+                        ies_es.update(v for v in vals if v)
 
-            tabelas.append((arq, df, col_uf, col_curso, col_ies))
+            metadados_arquivos.append({
+                "arq": arq,
+                "sep": sep,
+                "enc": enc,
+                "colunas_limpas": colunas_limpas,
+                "col_uf": col_uf,
+                "col_curso": col_curso,
+                "col_ies": col_ies,
+            })
 
-        # 2ª passada: filtra ES, aplica dicionário e adiciona no JSON consolidado
+        # 2ª passada (em blocos): filtra ES, traduz com o dicionário e consolida
+        consolidado = {
+            "id": fonte["id"],
+            "uf": "ES",
+            "exame": fonte["exame"],
+            "recorte": fonte["recorte"],
+            "ano_exame": fonte["ano"],
+            "url_utilizada": url_utilizada,
+            "atualizado_em": agora,
+            "aviso_metodologico": (
+                "O Inep ordena arquivos distintos dos microdados por variáveis diferentes "
+                "para proteção de dados (LGPD). Cada base permanece separada em 'bases'; "
+                "não cruze linhas entre arquivos diferentes pelo índice."
+            ),
+            "estrategia_vencedora": vencedora,
+            "tentativas_download": historico,
+            "dicionario_info": info_dicionario,
+            "resumo_tabelas": [],
+            "arquivos_ignorados_sem_chave_es": [],
+            "dicionario": {},
+            "bases": {},
+        }
+
         colunas_presentes: set[str] = set()
 
-        for arq, df, col_uf, col_curso, col_ies in tabelas:
+        for meta in metadados_arquivos:
+            arq = meta["arq"]
+            col_uf = meta["col_uf"]
+            col_curso = meta["col_curso"]
+            col_ies = meta["col_ies"]
             nome_limpo = arq.stem.lower().replace(" ", "_")
 
             if col_uf:
-                df_es = df[df[col_uf].astype(str).str.strip().str.upper().isin(VALORES_ES)]
                 criterio = f"coluna_uf ({col_uf})"
             elif col_curso and cursos_es:
-                df_es = df[df[col_curso].astype(str).str.strip().isin(cursos_es)]
                 criterio = "cruzamento_CO_CURSO_ES"
             elif col_ies and ies_es:
-                df_es = df[df[col_ies].astype(str).str.strip().isin(ies_es)]
                 criterio = "cruzamento_CO_IES_ES"
             else:
-                print(f"[AVISO] {arq.name} sem chave de UF/Curso/IES — ignorado.")
+                consolidado["arquivos_ignorados_sem_chave_es"].append(arq.name)
                 continue
 
-            df_es = df_es.copy()
-            colunas_presentes.update(c.strip().upper() for c in df_es.columns)
+            partes_es: list[pd.DataFrame] = []
+            total_bruto_brasil = 0
 
-            df_es.insert(0, "EXAME", EXAME_NOME)
-            df_es.insert(1, "ANO_EXAME", ANO_EXAME)
+            for chunk in pd.read_csv(
+                arq, sep=meta["sep"], encoding=meta["enc"], dtype=str,
+                chunksize=TAMANHO_BLOCO_CSV, low_memory=False, on_bad_lines="skip",
+            ):
+                total_bruto_brasil += len(chunk)
+                chunk.columns = limpar_nomes_colunas(list(chunk.columns))
+
+                if col_uf:
+                    mask = normalizar_serie_codigo(chunk[col_uf]).str.upper().isin(VALORES_ES)
+                elif col_curso:
+                    mask = normalizar_serie_codigo(chunk[col_curso]).isin(cursos_es)
+                else:
+                    mask = normalizar_serie_codigo(chunk[col_ies]).isin(ies_es)
+
+                filtrado = chunk[mask]
+                if not filtrado.empty:
+                    partes_es.append(filtrado)
+
+            if partes_es:
+                df_es = pd.concat(partes_es, ignore_index=True)
+            else:
+                df_es = pd.DataFrame(columns=meta["colunas_limpas"])
+
+            colunas_presentes.update(c.upper() for c in df_es.columns)
+            df_es.insert(0, "EXAME", fonte["exame"])
+            df_es.insert(1, "RECORTE", fonte["recorte"])
+            df_es.insert(2, "ANO_EXAME", fonte["ano"])
 
             df_es, colunas_traduzidas, descricoes_colunas = aplicar_dicionario(df_es, dicionario_completo)
             registros = df_es.astype(object).where(pd.notnull(df_es), None).to_dict(orient="records")
@@ -861,8 +1191,10 @@ def main():
             consolidado["resumo_tabelas"].append({
                 "base": nome_limpo,
                 "arquivo_original": arq.name,
+                "delimitador_detectado": meta["sep"],
+                "encoding_detectado": meta["enc"],
                 "criterio_filtro": criterio,
-                "total_bruto_brasil": len(df),
+                "total_bruto_brasil": total_bruto_brasil,
                 "total_es": len(df_es),
                 "total_colunas": len(df_es.columns),
                 "total_colunas_traduzidas": len(colunas_traduzidas),
@@ -870,7 +1202,7 @@ def main():
 
             consolidado["bases"][nome_limpo] = {
                 "criterio_filtro": criterio,
-                "total_bruto_brasil": len(df),
+                "total_bruto_brasil": total_bruto_brasil,
                 "total_es": len(df_es),
                 "colunas": list(df_es.columns),
                 "colunas_traduzidas": colunas_traduzidas,
@@ -878,20 +1210,91 @@ def main():
                 "dados": registros,
             }
 
-        # Guarda apenas o dicionário das variáveis que existem nas tabelas extraídas
+            del partes_es, df_es, registros
+            gc.collect()
+
         consolidado["dicionario"] = {
-            var: meta
-            for var, meta in sorted(dicionario_completo.items())
-            if var in colunas_presentes
+            var: m for var, m in sorted(dicionario_completo.items()) if var in colunas_presentes
         }
 
-    salvar_consolidado(consolidado)
-    limpar_saidas_antigas()
-    ARQUIVO_ERRO.unlink(missing_ok=True)
-    print(
-        f"Extração consolidada concluída via '{consolidado['estrategia_vencedora']}' "
-        f"({len(consolidado['bases'])} bases)."
-    )
+        nome_final, tamanho_mib, compactado, gzipado = salvar_json_com_limite(destino_json, consolidado)
+        entrada_indice.update({
+            "arquivo_saida": nome_final,
+            "tamanho_mib": tamanho_mib,
+            "compactado": compactado,
+            "gzipado": gzipado,
+            "total_bases_es": len(consolidado["bases"]),
+            "total_arquivos_ignorados": len(consolidado["arquivos_ignorados_sem_chave_es"]),
+        })
+        print(
+            f"[{fonte['id']}] Concluído: {nome_final} ({tamanho_mib} MiB, "
+            f"{len(consolidado['bases'])} bases ES)."
+        )
+
+    return entrada_indice
+
+
+def carregar_indice_anterior() -> dict[str, dict]:
+    if not ARQUIVO_INDICE.exists():
+        return {}
+    try:
+        dados = json.loads(ARQUIVO_INDICE.read_text(encoding="utf-8"))
+        return {item["id"]: item for item in dados.get("edicoes", []) if "id" in item}
+    except Exception:
+        return {}
+
+
+def main():
+    PASTA_SAIDA.mkdir(parents=True, exist_ok=True)
+    selecao = os.getenv("FONTES_ATIVAS", "").strip()
+
+    if selecao:
+        ids_alvo = {x.strip() for x in selecao.split(",") if x.strip()}
+        fontes = [f for f in FONTES_MICRODADOS if f["id"] in ids_alvo]
+    else:
+        fontes = [f for f in FONTES_MICRODADOS if f.get("ativa_por_padrao", True)]
+
+    if not fontes:
+        raise SystemExit("Nenhuma fonte válida selecionada em FONTES_ATIVAS.")
+
+    cache_proxies = {"buscado": False, "lista": []}
+    edicoes_indice = carregar_indice_anterior()
+    sucessos = 0
+
+    for fonte in fontes:
+        try:
+            res = processar_fonte(fonte, cache_proxies)
+            edicoes_indice[fonte["id"]] = res
+            sucessos += 1
+        except Exception as exc:
+            print(f"[{fonte['id']}] ERRO: {exc}")
+            anterior = edicoes_indice.get(fonte["id"], {})
+            edicoes_indice[fonte["id"]] = {
+                **anterior,
+                "id": fonte["id"],
+                "exame": fonte["exame"],
+                "recorte": fonte["recorte"],
+                "ano_exame": fonte["ano"],
+                "ultima_tentativa_em": datetime.now(timezone.utc).isoformat(),
+                "status": "erro",
+                "erro": str(exc)[:500],
+            }
+
+    indice_final = {
+        "uf": "ES",
+        "atualizado_em": datetime.now(timezone.utc).isoformat(),
+        "total_edicoes_registradas": len(edicoes_indice),
+        "edicoes": sorted(
+            edicoes_indice.values(),
+            key=lambda x: (-(int(x.get("ano_exame") or 0)), x.get("exame", ""), x.get("recorte", "")),
+        ),
+    }
+
+    with open(ARQUIVO_INDICE, "w", encoding="utf-8") as f:
+        json.dump(indice_final, f, ensure_ascii=False, indent=2)
+
+    if sucessos == 0:
+        raise SystemExit("[ERRO FATAL] Nenhuma edição pôde ser processada.")
 
 
 if __name__ == "__main__":
