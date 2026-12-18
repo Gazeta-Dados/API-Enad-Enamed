@@ -1,0 +1,18 @@
+{
+  "uf": "ES",
+  "atualizado_em": "2026-12-18T14:24:01.019425+00:00",
+  "fontes": [
+    {
+      "fonte": "enamed_2026",
+      "url": "https://download.inep.gov.br/microdados/microdados_enamed_2026.zip",
+      "status": "erro_download: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))",
+      "bases": []
+    },
+    {
+      "fonte": "enade_2025",
+      "url": "https://download.inep.gov.br/microdados/microdados_enade_2025.zip",
+      "status": "erro_download: 404 Client Error: Not Found for url: https://download.inep.gov.br/microdados/microdados_enade_2025.zip",
+      "bases": []
+    }
+  ]
+}
