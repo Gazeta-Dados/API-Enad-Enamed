@@ -1,2 +1,7 @@
-requests==2.32.3
-pandas==2.2.3
+requests>=2.32.0
+pandas>=2.2.0
+curl_cffi>=0.10.0
+playwright>=1.49.0
+openpyxl==3.1.5
+odfpy==1.4.1
+pdfplumber>=0.11.0
