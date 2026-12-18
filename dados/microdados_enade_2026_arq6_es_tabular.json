@@ -1,0 +1,4964 @@
+{
+  "base": "microdados_enade_2026_arq6",
+  "uf": "ES",
+  "criterio_filtro": "cruzamento_CO_CURSO_ES",
+  "atualizado_em": "2026-12-18T14:33:56.995020+00:00",
+  "total_registros": 991,
+  "dados": [
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "19"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "20"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "20"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "20"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "20"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "20"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "20"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "20"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "21"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "22"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "23"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "24"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "25"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "26"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "27"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "28"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "29"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "30"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "31"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "32"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "32"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "32"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "32"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "32"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "32"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "32"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "32"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "32"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "33"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "33"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "33"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "33"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "33"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "33"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "33"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "33"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "12813",
+      "NU_IDADE": "33"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "34"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "34"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "34"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "34"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "34"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "34"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "34"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "35"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "35"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "35"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "36"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "36"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "36"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "36"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "36"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "37"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "38"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "38"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "38"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "10224",
+      "NU_IDADE": "38"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "39"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "39"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "39"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "39"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "39"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "39"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "40"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "40"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "41"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "41"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "41"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "42"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "43"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "43"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "43"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "43"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "43"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "44"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "44"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "44"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "44"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "44"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "44"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "44"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "45"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "1438629",
+      "NU_IDADE": "45"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "45"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "46"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "46"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "72663",
+      "NU_IDADE": "46"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "86356",
+      "NU_IDADE": "50"
+    },
+    {
+      "ï»¿NU_ANO": "2026",
+      "CO_CURSO": "98406",
+      "NU_IDADE": "52"
+    }
+  ]
+}
