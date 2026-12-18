@@ -1,0 +1,61 @@
+name
+:
+Atualizar Microdados ES (Enade + Enamed)
+
+Copy path
+
+on
+:
+
+Copy path
+
+workflow_dispatch
+:
+
+Copy path
+
+inputs
+:
+1 key
+
+Copy path
+
+schedule
+:
+
+Copy path
+
+0
+:
+1 key
+
+Copy path
+
+permissions
+:
+
+Copy path
+contents
+:
+write
+
+Copy path
+
+jobs
+:
+
+Copy path
+
+coletar
+:
+
+Copy path
+runs-on
+:
+ubuntu-latest
+
+Copy path
+
+steps
+:
+5 itens
